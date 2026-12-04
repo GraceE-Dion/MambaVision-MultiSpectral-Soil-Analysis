@@ -1,0 +1,30 @@
+{
+  "manifest": "/data/Grace/MambaVision-MultiSpectral-Soil-Analysis/results/phase8c/full/composite_metadata.json",
+  "manifest_sha256": "f21b115e9009e5e052b510ef5b26e1d71121791d5237ba7543ec3ca47be83242",
+  "sanitized_val": "/data/Grace/Master_Detection_overlay_sanitized/val",
+  "indexed_targets": 203,
+  "composites": 1760,
+  "condition_counts": {
+    "A": 542,
+    "B": 609,
+    "C": 609
+  },
+  "eligible_targets": {
+    "A": 199,
+    "B": 203,
+    "C": 203
+  },
+  "unique_donors": 203,
+  "tier_counts": {
+    "1": 169,
+    "2": 34
+  },
+  "weak_support_count": 16,
+  "pixel_checked": 1760,
+  "pixel_exact_pass": 1760,
+  "issue_count": 0,
+  "issues": [],
+  "warnings": [],
+  "status": "PASS",
+  "scope": "Independent pixel equality, identity, and eligibility checks; not an assessment of visual artifacts, residual halo, or model robustness. Does not replay seeded donor selection or validate physical-sample independence."
+}
